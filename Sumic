@@ -1,0 +1,42 @@
+<p>
+    <h1>Sumic Digital World</h1>
+</p>
+<h2>Apprentice Form</h2>
+<form>
+    <label>Name:</label>
+    <input type="text" placeholder="Enter name"><br><br>
+
+    <label>Age:</label>
+    <input type="Age" placeholder="10 and above"><br><br>
+
+    <label>Class:</label>
+    <input type="Class" placeholder="JSS/SSS/UNIVERSITY STUDENT"><br><br>
+
+    <label>Phone Number:</label>
+    <input type="Phone Number" placeholder="+234"><br><br>
+
+</label>Sex<label>
+    <input type="radio" name="choice"> Male
+    <input type="radio" name="choice"> Female<br><br>
+
+    <label>Area of specification:</label><br>
+    <input type="checkbox"> studio training
+    <input type="checkbox"> Computer training<br><br>
+
+    <label>Your pledge:</label><br>
+    <textarea placeholder="I promise to be deligent..."></textarea><br><br>
+
+    <label>Choose:</label>
+    <select>
+        <option>Christian</option>
+        <option>Muslim</option>
+        <option>None of the above</option></option>
+</select><br><br>
+
+<label>Duration:</label>
+<Select>
+    <option>3 months</option>
+    <option>5 months</option>
+</Select><br><br>
+
+<button type="submit">Submit<a/SUMIC.html>
